@@ -4,18 +4,22 @@
  */
 window.ComerBemData = (() => {
   const SITE_CONFIG = {
-  brandName: 'Comer Bem',
-  legalName: 'Comer Bem Indústria e Distribuidora de Alimentos',
-  tagline: 'A porção certa para você!',
-  cnpj: '52.329.868/0001-33',
-  foundedYear: 2023,
-  yearsLabel: '3 Anos',
-  region: 'Rio Grande do Sul',
-  whatsappNumber: '5551997110190',
-  whatsappDisplay: '(51) 99711-0190',
-  instagramHandle: '@comer_bem_rs',
-  instagramUrl: 'https://www.instagram.com/comer_bem_rs/',
-};
+    brandName: 'Comer Bem',
+    legalName: 'Comer Bem Distribuidora de Alimentos',
+    tagline: 'A porção certa para você!',
+    cnpj: '52.329.868/0001-33',
+    foundedYear: 2023,
+    yearsLabel: '3 Anos',
+    city: 'Nova Petrópolis – RS',
+    address: 'Rua Frederico Michaelsen, 501, Sala 03 — Centro, Nova Petrópolis – RS',
+    hours: 'Segunda a sexta-feira, das 8h às 18h',
+    email: 'comercial@comerbemdistribuidora.com.br',
+    region: 'Rio Grande do Sul',
+    whatsappNumber: '5551997110190',
+    whatsappDisplay: '(51) 99711-0190',
+    instagramHandle: '@comer_bem_rs',
+    instagramUrl: 'https://www.instagram.com/comer_bem_rs/',
+  };
 
   const CATEGORIES = [
   { id: 'todos', label: 'Todos os Produtos' },
@@ -201,8 +205,8 @@ window.ComerBemData = (() => {
     a: 'Todas as nossas refeições são embaladas em bandejas com três divisórias e seladas termicamente em equipamento industrial Delpak. Essa selagem cria uma barreira hermética que preserva sabor, textura, aroma e segurança alimentar sem necessidade de conservantes artificiais.',
   },
   {
-    q: 'Vocês atendem tanto consumidor final quanto revendedores e empresas?',
-    a: 'Sim! Atuamos como indústria e distribuidora de alimentos no Rio Grande do Sul. Atendemos supermercados, lojas de conveniência, academias, empórios e refeitórios corporativos no atacado, além de pedidos diretos pelo WhatsApp.',
+    q: 'Quais regiões do Rio Grande do Sul a Comer Bem atende?',
+    a: 'Com sede em Nova Petrópolis – RS, distribuímos para Porto Alegre e Região Metropolitana, Vale dos Sinos, Vale do Paranhana, Serra Gaúcha, Litoral, Vale do Taquari, Região Carbonífera e Região Sul — atendendo comércios, empresas e clientes de segunda a sexta-feira, das 8h às 18h.',
   },
   {
     q: 'Qual é o tempo de preparo das refeições prontas?',
